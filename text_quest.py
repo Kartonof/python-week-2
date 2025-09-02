@@ -12,6 +12,10 @@ while True:
             chuice2_2 = input("2_2: ")
     elif chuice1 == "2":
         chuice3 = input("Кто тогда будет творить дела? (1-Дела не срочные, подождут, 2-И правда, кто если не я): ")
+        if chuice3 == "1":
+            chuice3_1 = input("Кто сделает дела лучше чем ты? (1-, 2-): ")
+        elif chuice3 == "2":
+            chuice3_2 = input("3_2: ")
 
     play_again = input("Хотите сиграть еще раз? (да/нет): ")
     if play_again.lower() != 'да':
